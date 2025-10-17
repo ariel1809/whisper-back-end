@@ -1,0 +1,37 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="fastapi" />
+          <option value="uvicorn" />
+          <option value="boto3" />
+          <option value="requests-oauthlib" />
+          <option value="cryptography" />
+          <option value="python-dotenv" />
+          <option value="pymongo" />
+          <option value="pydantic" />
+          <option value="email-validator" />
+          <option value="pyjwt" />
+          <option value="passlib" />
+          <option value="tzdata" />
+          <option value="motor" />
+          <option value="pytest" />
+          <option value="black" />
+          <option value="isort" />
+          <option value="flake8" />
+          <option value="mypy" />
+          <option value="python-jose" />
+          <option value="requests" />
+          <option value="pandas" />
+          <option value="numpy" />
+          <option value="python-multipart" />
+          <option value="jq" />
+          <option value="typer" />
+          <option value="bcrypt" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

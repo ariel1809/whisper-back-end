@@ -1,0 +1,14 @@
+{
+  "timestamp": "2025-09-30T16:46:09.897668",
+  "report_content": "\n# 🎯 RAPPORT D'ANALYSE EXPLORATOIRE COMPLÈTE\n\n## 📊 APERÇU GÉNÉRAL\n- **Dataset**: 1,338 lignes × 7 colonnes\n- **Usage mémoire**: 0.28 MB\n- **Types de données**: 3 object, 2 int64, 2 float64\n\n## 🔍 QUALITÉ DES DONNÉES\n- **Valeurs manquantes totales**: 0\n- **Taux de complétude**: 100.0%\n- **Lignes dupliquées**: 1\n- **Valeurs infinies**: 0\n\n## 📈 STATISTIQUES NUMÉRIQUES DÉTAILLÉES\n\n### age\n- **Moyenne**: 39.21 | **Médiane**: 39.00\n- **Écart-type**: 14.05 | **Plage**: [18.00, 64.00]\n- **Skewness**: 0.06 | **Outliers (IQR)**: 0\n\n### bmi\n- **Moyenne**: 30.66 | **Médiane**: 30.40\n- **Écart-type**: 6.10 | **Plage**: [15.96, 53.13]\n- **Skewness**: 0.28 | **Outliers (IQR)**: 9\n\n### children\n- **Moyenne**: 1.09 | **Médiane**: 1.00\n- **Écart-type**: 1.21 | **Plage**: [0.00, 5.00]\n- **Skewness**: 0.94 | **Outliers (IQR)**: 0\n\n### charges\n- **Moyenne**: 13270.42 | **Médiane**: 9382.03\n- **Écart-type**: 12110.01 | **Plage**: [1121.87, 63770.43]\n- **Skewness**: 1.52 | **Outliers (IQR)**: 139\n\n## 📋 STATISTIQUES CATÉGORIELLES\n\n### sex\n- **Catégories uniques**: 2\n- **Catégorie majoritaire**: male (676 occurrences)\n- **Entropie**: 1.00\n\n### smoker\n- **Catégories uniques**: 2\n- **Catégorie majoritaire**: no (1064 occurrences)\n- **Entropie**: 0.73\n\n### region\n- **Catégories uniques**: 4\n- **Catégorie majoritaire**: southeast (364 occurrences)\n- **Entropie**: 2.00\n\n## 💡 INSIGHTS ET RECOMMANDATIONS\n - ⚠️ **Variables avec nombreux outliers**: charges\n\n## 🎨 VISUALISATIONS GÉNÉRÉES\n- 4 graphiques créés et sauvegardés dans le dossier 'visualizations/'\n",
+  "visualizations": [
+    "visualizations/correlation_heatmap_20250930_163912.png",
+    "visualizations/numeric_distributions_20250930_163914.png",
+    "visualizations/boxplots_outliers_20250930_163917.png",
+    "visualizations/missing_values_analysis_20250930_163918.png"
+  ],
+  "data_shape": [
+    1338,
+    7
+  ]
+}
